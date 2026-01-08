@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Science+Gothic:wght@100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 1500px;
+    height: 600px;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    flex-direction: column;
+}
+#logo{
+    width: 15vw;
+}
+h1{
+    color: aliceblue;
+    font-family: "Science Gothic", sans-serif;
+}
+#name{
+    color: rgb(246, 225, 1);
+    font-size: 45px;
+}
+#va{
+    color: rgb(1, 152, 246);
+    font-size: 45px;
+}
+#voice{
+    width: 200px;
+    display: none;
+}
+#btn{
+    width: 30%; 
+    background : linear-gradient(to right,rgb(255, 225, 0) , rgb(0, 200, 255));
+    padding : 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-size: 20px;
+    border-radius: 20px;
+    color: white;
+    box-shadow: 2px 2px 10px rgb(255, 225, 0),2px 2px 10px rgb(0, 200, 255);
+    border: none;
+    transition: all 0.5s;
+    cursor: pointer;
+}
+#btn:hover{
+    box-shadow: 2px 2px 20px rgb(255, 225, 0),2px 2px 20px rgb(0, 200, 255);
+    letter-spacing: 2px;
+}
